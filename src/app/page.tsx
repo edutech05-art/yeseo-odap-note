@@ -71,7 +71,7 @@ export default function HomePage() {
       {/* 헤더 */}
       <header className="text-center pt-10 pb-6 px-4 relative z-10">
         <div className="text-3xl mb-1">🌹</div>
-        <h1 className="site-title">김은아의 오답노트</h1>
+        <h1 className="site-title">예서의 오답노트</h1>
         <div className="gold-divider" />
         <p className="site-subtitle">문제 사진을 올리면 AI가 유사 문제를 만들어드립니다</p>
       </header>
@@ -130,7 +130,7 @@ export default function HomePage() {
 
       {/* 푸터 */}
       <footer className="relative z-10 text-center text-xs text-blue-300 pb-8 tracking-widest">
-        김은아의 오답노트 · Powered by GPT-4o Vision
+        예서의 오답노트 · Powered by GPT-4o Vision
       </footer>
     </div>
   );
